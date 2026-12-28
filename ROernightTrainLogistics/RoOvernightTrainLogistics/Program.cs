@@ -279,7 +279,7 @@ namespace RoOvernightTrainLogistics
             B_i = new double[nodeSize];
             for (int i = 0; i < nodeSize; i++)
             {
-                B_i[i] = (maxtransportcost + maxpurchasecost + 1) * alldemand;
+                B_i[i] = (maxtransportcost + maxpurchasecost) * alldemand;
             }
             
             big_M = alldemand;
@@ -287,7 +287,7 @@ namespace RoOvernightTrainLogistics
             big_M_r = new double[pathSize];
             for (int r = 0; r < pathSize; r++)
             {
-                big_M_r[r] = (maxtransportcost + maxpurchasecost + 1) * Program.g_node_list[e_r[r]].NodeDemand;
+                big_M_r[r] = (maxtransportcost + maxpurchasecost) * Program.g_node_list[e_r[r]].NodeDemand;
             }            
         }
         
